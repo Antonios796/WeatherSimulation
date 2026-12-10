@@ -112,7 +112,7 @@ WeatherSimulation/
 | Member | Contribution |
 |---|---|
 | Antonios Mohsen Khalaf | Main developer: design and programming of the whole program (graphics, shaders, weather system, the three places, sound, keyboard and mouse input), the README and the report. |
-| Eslam Bhaa Elbakry | Ideas for the project, testing, reviewing the project and its documents, and suggestions to improve. |
+| Eslam Bhaa Elbakry | Ideas for the project, testing, reviewing the project and its documents, and suggestions to improve it. |
 
 ## Sources and licenses
 
